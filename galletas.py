@@ -1,3 +1,6 @@
-print(ore)
+ galletas 
+print(oreo)
 print(festival)
-print(chokis)
+print(ducales)
+print(saltin)
+print(chokies) 
